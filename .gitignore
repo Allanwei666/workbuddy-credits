@@ -1,0 +1,17 @@
+﻿# 运行时产物：不进库（pid、日志、看护状态、被拦截请求）
+logs/
+supervisors/
+*.pid
+*.bak*
+
+# 个人配置（可含 apiKey，勿提交）
+config.local.json
+.env
+.env.*
+
+# 依赖与编辑器
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db

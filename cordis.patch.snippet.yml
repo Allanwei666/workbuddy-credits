@@ -1,0 +1,18 @@
+﻿# 把下面这一条加到 DSH 的 cordis.patch.yml 末尾（%USERPROFILE%\.dsh\profiles\desktop\cordis.patch.yml）：
+#
+# 作用：DSH 每次发模型请求前顺手确认本地桥在跑，不在就后台拉起来（DSH 侧自愈）。
+# 不装它也能用 —— 只是进程被杀后要多等最多 60 秒（看护任务拉起来）。
+#
+# 注意两点：
+# 1. 路径要写成 file:/// + 绝对路径，并且必须 percent-encode：
+#    D:\Apps\workbuddy-bridge\dsh-guard.js
+#    -> file:///D:/Apps/workbuddy-bridge/dsh-guard.js
+#    （只对空格和中文做 percent-encode 即可；可以用 wb.cmd doctor 里的路径当参照，
+#      或运行 node -e "console.log(require('url').pathToFileURL('D:/xxx/dsh-guard.js').href)"）
+# 2. 这是本地插件文件，不是 npm 包，不需要 npm install，也不要去 DSH 插件市场里找。
+#
+# 把下面的路径换成你本机的实际路径（percent-encode 后）：
+- id: workbuddy-bridge-guard
+  name: 'file:///D:/Apps/workbuddy-bridge/dsh-guard.js'
+  config:
+    enabled: true

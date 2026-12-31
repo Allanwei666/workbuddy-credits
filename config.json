@@ -1,0 +1,141 @@
+{
+  "host": "127.0.0.1",
+  "port": 17871,
+  "upstream": "https://copilot.tencent.com/v2/chat/completions",
+  "defaultModel": "deepseek-v4-flash",
+  "keyFiles": [
+    "%WORKBUDDY_HOME%/keys.json",
+    "%APPDATA%/WorkBuddy/keys.json",
+    "%USERPROFILE%/.workbuddy/keys.json",
+    "key.txt",
+    "%DSH_HOME%/.credentials.yaml",
+    "%USERPROFILE%/.dsh/.credentials.yaml"
+  ],
+  "retry": 1,
+  "requestTimeoutMs": 900000,
+  "defaultContextWindow": 131072,
+  "defaultMaxTokens": 32768,
+  "compat": {
+    "systemAsUser": true
+  },
+  "guard": {
+    "enabled": true
+  },
+  "models": [
+    {
+      "id": "hy4",
+      "name": "Hy4",
+      "contextWindow": 131072,
+      "maxTokens": 32768,
+      "reasoning": true,
+      "note": "混元 4，WorkBuddy 界面 0.29x 计费"
+    },
+    {
+      "id": "hy4-flash",
+      "name": "Hy4 Flash",
+      "contextWindow": 131072,
+      "maxTokens": 32768,
+      "reasoning": true,
+      "note": "WorkBuddy 界面标「限时免费」"
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "contextWindow": 131072,
+      "maxTokens": 32768,
+      "reasoning": true,
+      "note": "WorkBuddy 界面 0.11x，夜间折扣"
+    },
+    {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "contextWindow": 131072,
+      "maxTokens": 32768,
+      "reasoning": true,
+      "note": "WorkBuddy 界面 0.69x，订阅优先"
+    },
+    {
+      "id": "glm-5.3",
+      "name": "GLM-5.3",
+      "contextWindow": 131072,
+      "maxTokens": 32768,
+      "reasoning": true,
+      "note": "WorkBuddy 界面 0.69x，订阅优先"
+    },
+    {
+      "id": "glm-5.3-flash",
+      "name": "GLM-5.3 Flash",
+      "contextWindow": 131072,
+      "maxTokens": 32768,
+      "reasoning": true,
+      "note": "WorkBuddy 界面 0.08x"
+    },
+    {
+      "id": "glm-5.3-flashx",
+      "name": "GLM-5.3 FlashX",
+      "contextWindow": 131072,
+      "maxTokens": 32768,
+      "reasoning": true,
+      "note": "WorkBuddy 界面 0.19x"
+    },
+    {
+      "id": "deepseek-v4-flash",
+      "name": "DeepSeek V4 Flash",
+      "contextWindow": 131072,
+      "maxTokens": 32768,
+      "reasoning": true,
+      "note": "最快最省，日常首选"
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "contextWindow": 131072,
+      "maxTokens": 32768,
+      "reasoning": true,
+      "note": "复杂推理与长任务"
+    },
+    {
+      "id": "glm-5.2",
+      "name": "GLM-5.2",
+      "contextWindow": 131072,
+      "maxTokens": 32768,
+      "reasoning": true
+    },
+    {
+      "id": "kimi-k2.6",
+      "name": "Kimi K2.6",
+      "contextWindow": 262144,
+      "maxTokens": 32768,
+      "reasoning": true
+    },
+    {
+      "id": "kimi-k3",
+      "name": "Kimi K3",
+      "contextWindow": 262144,
+      "maxTokens": 32768,
+      "reasoning": true
+    },
+    {
+      "id": "kimi-k2.5",
+      "name": "Kimi K2.5",
+      "contextWindow": 262144,
+      "maxTokens": 32768,
+      "reasoning": true
+    },
+    {
+      "id": "minimax-m2.7",
+      "name": "MiniMax M2.7",
+      "contextWindow": 131072,
+      "maxTokens": 32768,
+      "reasoning": true
+    },
+    {
+      "id": "auto",
+      "name": "Auto（WorkBuddy 自动选模型）",
+      "contextWindow": 131072,
+      "maxTokens": 32768,
+      "reasoning": false,
+      "note": "由服务端按负载选，实测常落到 glm-5.3-flash"
+    }
+  ]
+}
